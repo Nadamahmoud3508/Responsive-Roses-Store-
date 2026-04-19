@@ -1,0 +1,122 @@
+header {
+  background-color: rgb(179, 138, 145);
+  color: white; /* لون الكلام*/
+  padding: 15px 20px; /*size of background*/
+  display: flex;
+  justify-content: space-between; /* بتحط مسافات بين الكونتنت بتاع الهيدر*/
+  align-items: center;
+}
+
+/* Logo Styling */
+.logo h1 {
+  margin: 0;
+  font-size: 1.5em;
+}
+
+/* Navigation Styling */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 15px; /* مسافات بين هوم و الابوت و الباقي*/
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #781d3b;
+}
+
+/* Icons Styling */
+.icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+
+.icons a {
+  font-size: 24px;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.icons a:hover {
+  color: #781d3b;
+}
+/* Logo Image Styling */
+.logo-img {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.logo-img img {
+  max-height: 200px;
+  max-width: 150%;
+}
+.info {
+  background-color: #f0e6ea;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 50px;
+}
+
+.info h1 {
+  text-align: center;
+  color: #781d3b;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #781d3b;
+  outline: none;
+  box-shadow: 0 0 5px rgba(120, 29, 59, 0.5);
+}
+
+button {
+  width: 100%;
+  background-color: #b38a91;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #781d3b;
+}
